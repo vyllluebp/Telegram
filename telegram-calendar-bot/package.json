@@ -1,0 +1,26 @@
+{
+  "name": "telegram-calendar-bot",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Telegram bot to collect calendars and propose meeting slots",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "googleapis": "^131.0.0",
+    "node-ical": "^0.16.2",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
